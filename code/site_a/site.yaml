@@ -1,0 +1,10 @@
+map_id: site_a
+bounds:
+  xmin: 1.0
+  xmax: 7.0
+  ymin: 1.0
+  ymax: 5.0
+# 设备 D；yaw 在 waypoints.yaml 中由 atan2(D - P1) 计算
+device:
+  x: 6.0
+  y: 4.5

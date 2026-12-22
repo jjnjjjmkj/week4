@@ -1,0 +1,6 @@
+frame: map
+points:
+  - name: P1
+    x: 7.5
+    y: 1.5
+    yaw: 36.86989764584402
